@@ -1,6 +1,6 @@
 {
   "precios": {
-    "soja": 469,
+    "soja": 470,
     "maiz": 175,
     "trigo": 202,
     "girasol": 340
@@ -8,6 +8,6 @@
   "tc": {
     "oficial": 1629
   },
-  "timestamp": "2026-12-25T00:27:34.152752+00:00",
+  "timestamp": "2026-12-25T06:41:51.858801+00:00",
   "fuente": "Yahoo Finance via yfinance (GitHub Actions)"
 }
